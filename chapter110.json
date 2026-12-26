@@ -1,0 +1,24 @@
+{
+  "so": 110,
+  "tieu_de": "Merit of Sharing Food",
+  "sach": "The Book of Good Manners",
+  "gioi_thieu": "",
+  "hadiths": [
+    {
+      "so": 755,
+      "tieu_de": "Hadith 755",
+      "loi_hadith": "The food of two persons suffices for three persons, and the food of three persons suffices for four persons.",
+      "arabic_hadith": "",
+      "hadith_english": "755. Abu Hurairah (May Allah be pleased with him) reported: Messenger of Allah (PBUH) said, \"The food of two persons suffices for three persons, and the food of three persons suffices for four persons.\"\n[Al-Bukhari and Muslim].",
+      "phan_tich": ""
+    },
+    {
+      "so": 756,
+      "tieu_de": "Hadith 756",
+      "loi_hadith": "The food of one person suffices for two, the food of two persons suffices for four persons, and the food of four persons suffices for eight persons.",
+      "arabic_hadith": "",
+      "hadith_english": "756. Jabir bin `Abdullah (May Allah be pleased with him) reported: Messenger of Allah (PBUH) said, \"The food of one person suffices for two, the food of two persons suffices for four persons, and the food of four persons suffices for eight persons.\"\n[Muslim].",
+      "phan_tich": "This Hadith indicates that if a few persons share the same dinner-table, a small quantity of food will be enough for many persons. Moreover, this increases mutual love and fellow-feeling. A detailed light has already been shed on this topic in Chapter No. 62. See Hadith No. 565."
+    }
+  ]
+}
